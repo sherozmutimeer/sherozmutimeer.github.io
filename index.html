@@ -1044,4 +1044,4 @@ cur.classList.add('big');cur.textContent='DRAG';});
 stage.addEventListener('mouseleave',function(){
 cur.classList.remove('big');cur.textContent='';});}
 })();
-</script></body></html>
+</script><script>(()=>{const w=document.querySelector('.phoneWrap'),d=document.querySelector('.phone3d');if(!w||!d)return;let down=false,x=0,y=0,ry=-18,rx=5;w.style.touchAction='pan-y';w.addEventListener('pointerdown',e=>{down=true;x=e.clientX;y=e.clientY;d.style.animation='none'});addEventListener('pointermove',e=>{if(!down)return;ry+=(e.clientX-x)*.45;rx-=(e.clientY-y)*.25;rx=Math.max(-25,Math.min(25,rx));x=e.clientX;y=e.clientY;d.style.transform=`rotateY(${ry}deg) rotateX(${rx}deg)`});addEventListener('pointerup',()=>down=false);w.addEventListener('dblclick',()=>{ry=-18;rx=5;d.style.transform='';d.style.animation=''});})();</script></body></html>
